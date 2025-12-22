@@ -55,7 +55,7 @@
 ### 📫 Let's Connect
 
 If you're interested in collaborating or just want to talk about tech, feel free to reach out!  
-📬 [lmyguel0324@gmail.com](mailto:lmyguel0324@gmail.com) · 🌐 [Web]([](https://emervices.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/miguel-mercedes/)
+📬 [lmyguel0324@gmail.com](mailto:lmyguel0324@gmail.com) · 🌐 [Web](https://emervices.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/miguel-mercedes/)
 
 ---
 
