@@ -15,7 +15,7 @@
 ### 👋 About Me
 
 - 🎯 I'm a Full Stack Developer with 3+ years of experience building scalable, performant web applications.
-- 💼 Currently working at **Grupo Read**, leading initiatives focused on refactoring legacy systems, clean architecture, and scalable infrastructure.
+- 💼 Currently working at **Kleio Technology**, leading initiatives focused on refactoring legacy systems, clean architecture, and scalable infrastructure.
 - 🧠 Passionate about **clean code**, **design systems**, and **collaborative development** in agile teams.
 - 🔧 Comfortable in both frontend and backend, with growing depth in backend architecture and system design.
 - 🌱 Currently diving deeper into system scalability, DevOps basics, and software architecture patterns.
