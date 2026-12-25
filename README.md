@@ -17,7 +17,10 @@ The code for these two is private. The ones below are open.
 
 - **[hermes-design-review](https://github.com/MigueMercedes/hermes-design-review)**: review clickable HTML mockups on one canvas, with pin comments and versions, before anyone writes the real code.
 - **[pragspec](https://github.com/MigueMercedes/pragspec)**: `npx pragspec init` adds a spec-driven workflow to any repository.
+- **[hermes-mcp-bridge](https://github.com/MigueMercedes/hermes-mcp-bridge)**: an MCP server that lets Claude talk with a Hermes agent running on your own machine, behind OAuth 2.1 and a fixed set of rules.
+- **[memoria](https://github.com/MigueMercedes/memoria)**: long-term memory for coding agents, stored on your own computer and shared through MCP or HTTP.
 - **[agent-workspace-setup](https://github.com/MigueMercedes/agent-workspace-setup)**: sets up Codex and Claude Code to work in a repository without overwriting its own rules.
+- **[client-directory](https://github.com/MigueMercedes/client-directory)**: a full-stack client manager in React and NestJS, with end-to-end tests on both sides.
 
 ### How I test
 
